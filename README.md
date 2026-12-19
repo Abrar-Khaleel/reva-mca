@@ -4,11 +4,11 @@ Centralized repository of unit PPTs, lecture notes, and IA1 / IA2 / SEE question
 
 ## Semesters
 
-| Semester | Directory | Available Resources |
-| :--- | :--- | :--- |
-| **Semester 01** | [`./sem-01`](./sem-01) | IA1 / IA2 / SEE Question Papers *(Unit PPTs coming soon)* |
-| **Semester 02** | [`./sem-02`](./sem-02) | All Unit PPTs (`unit-1` to `unit-4`), IA1 / IA2 / SEE Question Papers |
-| **Semester 03** | [`./sem-03`](./sem-03) | All Unit PPTs (`unit-1` to `unit-4`) |
+| Semester | Directory |
+| :--- | :--- |
+| **Semester 01** | [`./sem-01`](./sem-01) |
+| **Semester 02** | [`./sem-02`](./sem-02) |
+| **Semester 03** | [`./sem-03`](./sem-03) |
 
 ---
 
